@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private data (DO NOT UPLOAD)
+data/
+
+# OS
+Thumbs.db
+.DS_Store
